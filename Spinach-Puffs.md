@@ -6,10 +6,10 @@
 This recipe book will be broken down into chapters, with the directory structure mimicking the chapters. The chapters will be the following: 
 
 1. Breakfast
-2. Main dishes
-3. Side dishes
-4. Desserts
-5. Index
+1. Main dishes
+1. Side dishes
+1. Desserts
+1. Index
 
 The Index chapter will be an all-inclusive, redundant index which breaks down the book into food categories. The goal of the index is to provide an easy way to search for a certain type of food. An example of this breakdown is as follows
 
